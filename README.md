@@ -57,3 +57,11 @@ src/
   main.jsx
   index.css
 ```
+
+## Application Screenshots
+
+Screenshots of the home, dashboard, student list, add-student form, details, and 404 pages can be added here after testing the application in a browser.
+
+## Live Deployment
+
+Not deployed yet. Add the deployed application URL here after deployment.
