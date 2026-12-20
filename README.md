@@ -120,7 +120,29 @@ npm run preview
 
 ## 📸 Application Screenshots
 
-Screenshots can be placed in a `screenshots/` folder and displayed here after the application is tested.
+### Home Page
+
+![Home Page](screenshots/home.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Students Page
+
+![Students Page](screenshots/students.png)
+
+### Add Student Page
+
+![Add Student Page](screenshots/add-student.png)
+
+### Student Details Page
+
+![Student Details Page](screenshots/student-details.png)
+
+### 404 Page
+
+![404 Page](screenshots/not-found.png)
 
 ---
 
